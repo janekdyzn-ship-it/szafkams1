@@ -1,0 +1,81 @@
+# ===== szafkams - konfiguracja =====
+# Kolory: kody & (np. &c = czerwony, &l = pogrubienie). Placeholdery w {nawiasach}.
+
+# Kostiumy. Klucz (np. "kostka") to ID uzywane w /aszafa dajkostium <id> <czas>.
+# ID pisz malymi literami, bez kropek i spacji.
+costumes:
+  kostka:
+    name: "&fKostium &cKostka"
+    material: LEATHER_CHESTPLATE
+    description:
+      - "&7Właściwości:"
+      - "&8» &f+5% do perku &bŻycia"
+      - "&8» &f50% wolniejsze zużywanie &7Elytry"
+      - "&8» &fSzansa na &aprezent urodzinowy &fgdy jesteśmy atakowani"
+      - "&8» &f3x &c&lSHIFT &fjesteś chroniony &cefektem karuzeli &fprzez 6 sekund"
+  wilkolaczka:
+    name: "&fKostium &bWilkołaczka"
+    material: LEATHER_CHESTPLATE
+    description:
+      - "&7Właściwości:"
+      - "&8» &f+5% do perku &dDrugiego życia"
+      - "&8» &fSzansa na &2zarażenie wścieklizną"
+      - "&8» &f3x &c&lSHIFT &fotrzymujemy &befekt szybkości IV &fna 10 sekund"
+  plazowicz:
+    name: "&fKostium &ePlażowicza"
+    material: LEATHER_CHESTPLATE
+    description:
+      - "&7Właściwości:"
+      - "&8» &fSzansa na &czablokowanie perka &fprzeciwnika"
+      - "&8» &f+5% do perku &czwiększonych obrażeń"
+      - "&8» &fNigdy nie stajesz się &9głodny"
+      - "&8» &f3x &c&lSHIFT &fzostajemy &apomniejszeni &fo 20% na kilka sekund"
+  profesorka:
+    name: "&fKostium &aProfesorka"
+    material: LEATHER_CHESTPLATE
+    description:
+      - "&7Właściwości:"
+      - "&8» &f+5% do perku &aSzczęściarza"
+      - "&8» &f15% szans na &3blokadę hita &fponiżej 2 serc"
+      - "&8» &f3x &c&lSHIFT &fstajemy się odporni na &cobrażenia &fna 2 sekundy"
+
+# Odłamek przedłużający kostiumy.
+shard:
+  # Ile czasu dodaje jeden odłamek (formaty: 30m, 12h, 7d, 1d12h).
+  extend-time: "7d"
+  # Wygląd domyślny - używany dopóki admin nie ustawi własnego przedmiotu komendą /aszafa ustawodlamek.
+  material: PRISMARINE_SHARD
+  name: "&b&lOdłamek Garderoby"
+  glow: true
+  lore:
+    - "&7Użyj w menu &f/szafa&7,"
+    - "&7aby przedłużyć kostium."
+    - ""
+    - "&8» &fPPM na kostium &8- &7przedłuż o &b{time}"
+
+# Ustawienia GUI
+gui:
+  title: "&8Garderoba"
+  rows: 5                       # 3-6
+  filler-material: GRAY_STAINED_GLASS_PANE
+  prev-page: "&e« Poprzednia strona"
+  next-page: "&eNastępna strona »"
+  empty:
+    material: BARRIER
+    name: "&cBrak kostiumów"
+    lore:
+      - "&7Nie posiadasz jeszcze żadnych kostiumów."
+  remove:
+    material: RED_DYE
+    name: "&cZdejmij kostium"
+    lore:
+      - "&7Kliknij, aby wyłączyć aktualny kostium."
+  lines:
+    remaining: "&7Pozostało: &f{time}"
+    expired: "&7Pozostało: &c&lWYGASŁ"
+    active: "&7Status: &a&lAKTYWNY"
+    inactive: "&7Status: &c&lNIEAKTYWNY"
+    hint-equip: "&8» &eLPM &7- załóż kostium"
+    hint-unequip: "&8» &eLPM &7- zdejmij kostium"
+    hint-extend: "&8» &ePPM &7- przedłuż odłamkiem (+{time})"
+    hint-expired: "&8» &cKostium wygasł i nie można go przedłużyć"
